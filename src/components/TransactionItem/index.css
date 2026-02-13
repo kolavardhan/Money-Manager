@@ -1,0 +1,47 @@
+.history-item {
+  height: 40px;
+  width: 100%;
+  border-top: none;
+  border: 1px solid #7e858e;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  color: #7e858e;
+  font-weight: 500;
+}
+
+.type-delete-box {
+  height: 20px;
+  width: 200px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.delete-btn {
+  height: 20px;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.delete-img {
+  height: 20px;
+}
+
+.history-item-type {
+  color: #7e858e;
+  font-weight: 500;
+}
+
+.history-title {
+  height: 20px;
+  width: 100px;
+}
+
+.history-amount {
+  height: 20px;
+  width: 100px;
+}

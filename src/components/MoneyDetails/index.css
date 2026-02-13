@@ -1,0 +1,50 @@
+.Money-Details {
+  height: 120px;
+  width: 80%;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.MD {
+  height: 120px;
+  width: 250px;
+  border-radius: 10px;
+  background-color: antiquewhite;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.md-img {
+  height: 60px;
+}
+
+.balance-box {
+  background-color: #ecfccb;
+  border: 1.5px solid #84cc16;
+}
+
+.income-box {
+  background-color: #cffafe;
+  border: 1.5px solid #06b6d4;
+}
+
+.expenses-box {
+  background-color: #ede9fe;
+  border: 1.5px solid #7c3aed;
+}
+
+.ab-para {
+  margin-bottom: 10px;
+  color: #7e858e;
+  font-weight: 500;
+}
+
+.ab-heading {
+  font-size: 28px;
+  margin-top: 0;
+  color: #475569;
+}

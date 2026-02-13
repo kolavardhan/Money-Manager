@@ -1,0 +1,152 @@
+.MoneyManager-bg {
+  min-height: 100vh;
+  max-height: auto;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: Roboto;
+}
+
+.Greetings-banner {
+  margin-top: 20px;
+  height: 140px;
+  width: 80%;
+  background-image: url('https://assets.ccbp.in/frontend/react-js/money-manager/money-manager-bg.png');
+  background-size: cover;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 40px;
+}
+
+.Gb-heading {
+  margin-bottom: 5px;
+  color: #475569;
+}
+
+.Gb-para {
+  margin-top: 0;
+  color: #7e858e;
+  font-weight: 500;
+}
+
+.Gb-para-style {
+  color: #0b69ff;
+}
+
+.Transaction-History {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  width: 80%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  height: 400px;
+  /* background-color: lightblue; */
+}
+
+.Add-Transaction {
+  height: 100%;
+  width: 35%;
+  border-radius: 10px;
+  border: 1.5px solid #cbd5e1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.at-title {
+  color: #475569;
+  font-size: 20px;
+  margin-bottom: 0;
+  margin-top: 0;
+}
+
+.add-transaction-form {
+  width: 80%;
+  height: 80%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.input-box {
+  height: 60px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.label-text {
+  color: #7e858e;
+  font-weight: 500;
+}
+
+.ib-input {
+  height: 35px;
+  padding-left: 5px;
+  outline: none;
+}
+
+.add-btn {
+  height: 40px;
+  width: 80px;
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+  background-color: #0b69ff;
+  cursor: pointer;
+}
+
+.History {
+  height: 100%;
+  width: 60%;
+  border-radius: 10px;
+  border: 1.5px solid #cbd5e1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.history-box {
+  height: 80%;
+  width: 90%;
+}
+
+.history-container {
+  margin-top: 20px;
+  padding-left: 0;
+  list-style-type: none;
+}
+
+.history-header {
+  height: 40px;
+  width: 100%;
+  border: 1px solid #7e858e;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  color: #475569;
+  font-weight: 600;
+}
+
+.history-title {
+  height: 20px;
+  width: 100px;
+}
+
+.history-amount {
+  height: 20px;
+  width: 100px;
+}
+
+.history-type {
+  height: 20px;
+  width: 200px;
+}
